@@ -1,5 +1,5 @@
 ##Step 0 什麼是PCM?
-   [PCM](https://zh.wikipedia.org/wiki/%E8%84%88%E8%A1%9D%E7%B7%A8%E7%A2%BC%E8%AA%BF%E8%AE%8A) (Pulse Code Modulation)是一種類比音訊資料的儲存格式，PCM將訊號的強度依照同樣的間距分成數段（取樣時間)，然後用獨特的數位記號（通常是二進位）來量化。
+   [PCM (Pulse Code Modulation)](https://zh.wikipedia.org/wiki/%E8%84%88%E8%A1%9D%E7%B7%A8%E7%A2%BC%E8%AA%BF%E8%AE%8A)是一種類比音訊資料的儲存格式，PCM將訊號的強度依照同樣的間距分成數段（[取樣](https://zh.wikipedia.org/wiki/%E5%8F%96%E6%A8%A3))，然後用獨特的數位記號（通常是二進位）來量化。
 (https://github.com/will127534/Arduino_Taiwan/wiki/%E8%A7%A3%E9%99%A4%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E5%BC%B7%E5%88%B6%E7%B0%BD%E7%AB%A0)設定
    
    如果已經設定過了,到/software/Driver/再usbasp.inf按右鍵選安裝

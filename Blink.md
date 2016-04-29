@@ -1,6 +1,6 @@
 ##Step 1 安裝驅動程式
    Windows 8 之後由於微軟的限制,安裝沒有簽章過的驅動程式需要先經過設定
-   請先到[解除驅動程式強制簽章]設定
+   請先到[解除驅動程式強制簽章](https://github.com/will127534/Arduino_Taiwan/wiki/%E8%A7%A3%E9%99%A4%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E5%BC%B7%E5%88%B6%E7%B0%BD%E7%AB%A0)設定
    
    如果已經設定過了,到/software/Driver/再usbasp.inf按右鍵選安裝
    安裝完成之後,可以到裝置管理員確認  

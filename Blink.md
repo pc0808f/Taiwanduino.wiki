@@ -4,6 +4,7 @@
    
    如果已經設定過了,到/software/Driver/再usbasp.inf按右鍵選安裝
    安裝完成之後,可以到裝置管理員確認
+   如圖:
    ![](http://i.imgur.com/FkS5GOB.png)
 
 ## Step 2 安裝Arduino Board file

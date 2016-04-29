@@ -1,0 +1,17 @@
+##Step 1 安裝驅動程式
+   Windows 8 之後由於微軟的限制,安裝沒有簽章過的驅動程式需要先經過設定
+   請先到[解除驅動程式強制簽章]設定
+   
+   如果已經設定過了,到/software/Driver/再usbasp.inf按右鍵選安裝
+   安裝完成之後,可以到裝置管理員確認
+   ![](http://i.imgur.com/FkS5GOB.png)
+
+## Step 2 安裝Arduino Board file
+   把/software/Arduino plugin/底下的資料夾複製到Arduino IDE的資料夾底下
+
+## Step 3 \上傳/
+   打開最經典的範例 Blink 位於檔案>範例>Basic>Blink
+   還有工具>板子
+   如果要用USB上傳,選擇Arduino_Taiwan(USB)
+   如果要用FTDI上傳,選擇Arduino_Taiwan(FTDI),另外也要選擇Com port
+   按下上傳,應該可以看到台灣中部的LED燈再閃爍了

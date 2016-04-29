@@ -10,7 +10,7 @@
 
 
 如果你是剛拿到板子要開始使用
-請到 [Blink]
+請到 [Blink](https://github.com/will127534/Arduino_Taiwan/wiki/Blink)
 
 想了解硬體細節的可以到
 [Hardware]

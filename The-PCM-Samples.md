@@ -4,7 +4,7 @@
    [![](http://i.imgur.com/Njs88PY.png?1)](http://i.imgur.com/Njs88PY.png)
    >一個週期的sine波被量化成0到255的8位元數值
 
-   **取樣頻率 (Sampling Frequency)** 即每一秒內所紀錄或播放的資料點(samples)數。在這個範例中，我們使用 8KHz 的取樣頻率，代表每一秒由*8000筆資料*所組成
+   **取樣頻率 (Sampling Frequency)** 即每一秒內所紀錄或播放的資料點(samples)數。在這個範例中，我們使用 8KHz 的取樣頻率，代表每一秒由 *8000筆資料* 所組成
 
 ## Step 2 安裝Arduino Board file
    把/software/Arduino plugin/底下的資料夾複製到Arduino IDE的資料夾底下  

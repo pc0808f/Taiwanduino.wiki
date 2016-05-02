@@ -8,8 +8,12 @@
 
    **取樣頻率 (Sampling Frequency)** 即每一秒內所紀錄或播放的資料點(samples)數。在這個範例中，我們使用 **8KHz 的取樣頻率**，代表每一秒的音訊是由 *8000筆資料* 所組成。
 
-## Step 2 安裝Arduino Board file
-   把/software/Arduino plugin/底下的資料夾複製到Arduino IDE的資料夾底下  
+   Audacity是一支相當優秀的音訊處理軟體，以下說明會教你如何使用Audacity搭配二進位編輯器匯出 8KHz 取樣率的 unsigned 8 bit PCM 格式
+
+## Step 1 啟動 Audacity
+   如果您還沒有安裝Audacity音訊編輯程式，請參考 安裝Audacity
+   
+   
 
 ## Step 3 \上傳/
    打開最經典的範例 Blink 位於檔案>範例>Basic>Blink  

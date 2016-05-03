@@ -18,6 +18,6 @@
 
 ***
 
-想看我講硬體細節的可以到[Hardware]
+想看我講硬體細節的可以到[Hardware](https://github.com/will127534/Taiwanduino/wiki/Hardware)
 
 

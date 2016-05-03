@@ -6,9 +6,8 @@
 這時候我第一個想到的其實是用Attiny85的版本,畢竟國內外N堆人都曾經做過同樣的東西  
 
 不過這時候CoWorker DC提到了想要加撥放器的功能,基本上就是PWM播放Wav檔案  
-這時候Attiny85的問題就是Pin腳太少,不拔下來沒辦法燒錄,這時候剛好想起來之前Adafruit做過的[Trinkit pro](https://www.adafruit.com/product/2000)  
-用的就是Atmega328 + V-USB的bootloader,做到類似Attiny85 USB開發板那種,用GPIO模擬USB HID  
-然後以此作為上傳的通道  
+這時候Attiny85的問題就是Pin腳太少,不拔下來沒辦法燒錄,這時候剛好想起來之前Adafruit做過的[Trinkit pro](https://www.adafruit.com/product/2000)用的就是Atmega328 + V-USB的bootloader,  
+做到類似Attiny85 USB開發板那種,用GPIO模擬USB HID,然後以此作為上傳的通道  
 
 又為了存放Wav檔,所以另外加了SPI Flash,然後再把其中一個PWM pin拉出來,配合2N2222 + 電阻 + 喇叭,做完撥放器的部分  
 然後配合電容式觸控,就可以完成撥放器的功能了

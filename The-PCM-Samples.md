@@ -100,18 +100,18 @@
    ![HEX Editor](http://i.imgur.com/0NiwibR.png) 
 
 ## Step 15 找到data
-   如果您先前有匯出正確的格式，可以在第 3 行第 5 ~ 8 列的位置 
-   找到 "data" 四個字元的16進位碼 "64 61 74 61" 
-   ![找到data](http://i.imgur.com/PvXRdRz.png) 
+   如果您先前有匯出正確的格式，可以在第 3 行第 5 ~ 8 列的位置  
+   找到 "data" 四個字元的16進位碼 "64 61 74 61"  
+   ![找到data](http://i.imgur.com/PvXRdRz.png)  
    
-   data往左代表Microsoft WAV格式的檔頭，就如同一個容器一般 
-   data往右的字元，會有一組二進位的 Samples 大小紀錄(Subchunk1Size)，位在第 3 行第 9 ~ c 列的位置 
-   Samples 大小紀錄之後才會是PCM Samples 詳細說明請[點此](http://soundfile.sapp.org/doc/WaveFormat/) 
-   ![Samples 大小紀錄](http://i.imgur.com/8sG6GMK.png) 
+   data往左代表Microsoft WAV格式的檔頭，就如同一個容器一般  
+   data往右的字元，會有一組二進位的 Samples 大小紀錄(Subchunk1Size)，位在第 3 行第 9 ~ c 列的位置  
+   Samples 大小紀錄之後才會是PCM Samples 詳細說明請[點此](http://soundfile.sapp.org/doc/WaveFormat/)  
+   ![Samples 大小紀錄](http://i.imgur.com/8sG6GMK.png)  
    
-   如果您先前有繪出正確的格式，可以在第 3 行第 5 ~ 8 列的位置
-   找到 "data" 四個字元的16進位碼 "64 61 74 61"
-   ![找到data](http://i.imgur.com/PvXRdRz.png)
+   如果您先前有繪出正確的格式，可以在第 3 行第 5 ~ 8 列的位置  
+   找到 "data" 四個字元的16進位碼 "64 61 74 61"  
+   ![找到data](http://i.imgur.com/PvXRdRz.png)  
 
 ## Step 3 \上傳/
    打開最經典的範例 Blink 位於檔案>範例>Basic>Blink  

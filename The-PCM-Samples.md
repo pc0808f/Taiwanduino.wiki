@@ -106,8 +106,8 @@
    
    data往左代表Microsoft WAV格式的檔頭，就如同一個容器一般   
    data往右的字元，會有一組二進位的 Samples 大小紀錄(Subchunk1Size)，位在第 3 行第 9 ~ c 列的位置   
-      > Samples 大小紀錄之後才會是PCM Samples   
-   詳細說明請[點此](http://soundfile.sapp.org/doc/WaveFormat/)   
+   > Samples 大小紀錄之後才會是PCM Samples  
+   詳細說明請[點此](http://soundfile.sapp.org/doc/WaveFormat/)    
     
    ![Samples 大小紀錄](http://i.imgur.com/8sG6GMK.png)   
    

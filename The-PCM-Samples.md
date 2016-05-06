@@ -104,10 +104,11 @@
    找到 "data" 四個字元的16進位碼 "64 61 74 61"   
    ![找到data](http://i.imgur.com/PvXRdRz.png)   
    
-      data往左代表Microsoft WAV格式的檔頭，就如同一個容器一般   
-      data往右的字元，會有一組二進位的 Samples 大小紀錄(Subchunk1Size)，位在第 3 行第 9 ~ c 列的位置   
+   data往左代表Microsoft WAV格式的檔頭，就如同一個容器一般   
+   data往右的字元，會有一組二進位的 Samples 大小紀錄(Subchunk1Size)，位在第 3 行第 9 ~ c 列的位置   
       > Samples 大小紀錄之後才會是PCM Samples   
-      詳細說明請[點此](http://soundfile.sapp.org/doc/WaveFormat/)   
+   詳細說明請[點此](http://soundfile.sapp.org/doc/WaveFormat/)   
+    
    ![Samples 大小紀錄](http://i.imgur.com/8sG6GMK.png)   
    
 ## Step 16 選擇並複製PCM Samples   

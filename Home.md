@@ -9,7 +9,9 @@
 而這張板子最主要的功能是能夠藉由觸控來播放不同的聲音,但同時這也是一片Arduino相容版
 硬體上目的是讓初學者不用焊接SMD的零件,所以採用全SMD的設計(連USB都是DIP)  
 
-如果你是剛拿到板子要開始上傳程式
+[組裝說明](https://github.com/will127534/Taiwanduino/wiki/%E7%B5%84%E8%A3%9D%E8%AA%AA%E6%98%8E)
+
+如果你組裝完板子要開始上傳程式
 請到 [Blink](https://github.com/will127534/Arduino_Taiwan/wiki/Blink)
 
 如果想要自己丟音效檔案進去,請到[自製音效]

@@ -20,6 +20,6 @@
 
 ***
 
-想看我講硬體細節的可以到[Hardware](https://github.com/will127534/Taiwanduino/wiki/Hardware)
+設計理念與構想細節的可以到[Design](https://github.com/will127534/Taiwanduino/wiki/Design)
 
 

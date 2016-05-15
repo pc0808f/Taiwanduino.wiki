@@ -1,6 +1,6 @@
 ##TaiwanDuino設計源由
 　　這張板子是在 Openlab.Taipei 週三來碗 Arduino 的聚會時，提出的idea：  
-　　 > 設計一張台灣形狀的電路板。
+ > 設計一張台灣形狀的電路板。
 
 　　於是就由平時就有在製作電子小玩具的[偉峻](http://will-123456.blogspot.tw/)和[DC](http://davidchensbase.blogspot.tw/)接招，一起將它設計完成。
 

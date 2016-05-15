@@ -2,11 +2,11 @@
 　　這張板子是在 Openlab.Taipei 週三來碗 Arduino 的聚會時，提出的idea：  
    > 設計一張台灣形狀的電路板。
 
-   於是就由平時就有在製作電子小玩具的[偉峻](http://will-123456.blogspot.tw/)和[DC](http://davidchensbase.blogspot.tw/)接招，一起將它設計完成。
+　　於是就由平時就有在製作電子小玩具的[偉峻](http://will-123456.blogspot.tw/)和[DC](http://davidchensbase.blogspot.tw/)接招，一起將它設計完成。
 
-   偉峻的最初目的是讓大家都能焊接出一個台灣形狀的 Arduino 相容版，這個目的就先限制住了零件的選擇，我們基本上只能選擇引腳式 (DIP) 的零件。原本也有考慮使用 Attiny85 來達成，不過因為Pin腳太少，不拔下來沒辦法燒錄，這時候剛好想起來之前 Adafruit 做過的 [Trinkit pro](https://www.adafruit.com/product/2000) ，它用的就是 Atmega328P + V-USB 的 bootloader ，能做到類似 Attiny85 USB 開發板的形式，用 GPIO 模擬 USB HID ，然後以此直接上傳編譯過的程式。
+　　偉峻的最初目的是讓大家都能焊接出一個台灣形狀的 Arduino 相容版，這個目的就先限制住了零件的選擇，我們基本上只能選擇引腳式 (DIP) 的零件。原本也有考慮使用 Attiny85 來達成，不過因為Pin腳太少，不拔下來沒辦法燒錄，這時候剛好想起來之前 Adafruit 做過的 [Trinkit pro](https://www.adafruit.com/product/2000) ，它用的就是 Atmega328P + V-USB 的 bootloader ，能做到類似 Attiny85 USB 開發板的形式，用 GPIO 模擬 USB HID ，然後以此直接上傳編譯過的程式。
 
-   DC 提到了想要加入撥放器的功能，使用 PWM 播放音訊資料，播放能夠發揚台灣特色的音效。會這麼想，主要是因為約在前年年底 OpenLab.Taipei 進行[口丁蛋蛋計畫](https://goo.gl/n4Idce)時，要製作播放音效的裝置，另外買了昂貴的播放音效的專用模組，卻忽略了 MCU 本身能夠處理簡單音效的能力。所以為了推廣這種
+　　DC 提到了想要加入撥放器的功能，使用 PWM 播放音訊資料，播放能夠發揚台灣特色的音效。會這麼想，主要是因為約在前年年底 OpenLab.Taipei 進行[口丁蛋蛋計畫](https://goo.gl/n4Idce)時，要製作播放音效的裝置，另外買了昂貴的播放音效的專用模組，卻忽略了 MCU 本身能夠處理簡單音效的能力。所以為了推廣這種
 使用 Atmega328P 作為播放器做法，而加入了音效播放的功能。
 
 ###關於TaiwanDuino電路

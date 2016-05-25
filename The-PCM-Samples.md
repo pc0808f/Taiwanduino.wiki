@@ -147,4 +147,4 @@
    ![複製PCM Samples](http://i.imgur.com/j7e2t0O.png)   
    
    關於陣列的長度，只需要將您在底下狀態列中的 length 值除以 5 (5個字一組)，即為您的陣列長度   
-   例如這裡是 59400 / 5 = 11880，即為 11880 個元素的 PCM Samples 陣列
+   例如這裡是 59400 / 5 = 11880，即為 11880 個bytes的 PCM Samples 陣列

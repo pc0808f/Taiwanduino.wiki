@@ -14,7 +14,7 @@
 如果你組裝完板子要開始上傳程式
 請到 [Blink](https://github.com/will127534/Arduino_Taiwan/wiki/Blink)
 
-如果想要自己丟音效檔案進去,請到[自製音效]
+如果想要自己丟音效檔案進去,請到[自製音效](https://github.com/will127534/Taiwanduino/wiki/%E8%87%AA%E8%A3%BD%E9%9F%B3%E6%95%88)
 
 
 

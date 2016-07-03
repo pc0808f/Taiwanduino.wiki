@@ -1,6 +1,4 @@
 ##Welcome to Taiwanduino wiki!
-(施工中RRRRRR,正在和各種報告交戰中)
-***
 
 這張是利用Arduino UNO的MCU Atmega328P 與 Adafruit trinket pro 的 [bootloader]
 (https://github.com/adafruit/Adafruit_ProTrinket_Bootloader)所製作的  

@@ -16,7 +16,7 @@
    還有工具>板子  
      如果要用USB上傳,選擇Taiwanduino(USB),Programer選Taiwanduino
      如果要用FTDI上傳,選擇Taiwanduino(FTDI),另外也要選擇Com port  
-   按下上傳,應該可以看到台灣中部的LED燈再閃爍了,順帶一提中部的Led就是pin D13  
+   按下板子的Reset鍵之後上傳,應該可以看到台灣中部的LED燈再閃爍了,順帶一提中部的Led就是pin D13  
 
 
 

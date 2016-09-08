@@ -31,40 +31,40 @@
 |  24. 	| Variable Resistor         |  1 	|               	| ![][VR_VERT_R09.png] |  
   
 
-## Step 2 Resistor & Crystal
-The golden rule of soldering boards is solder from the lower parts to higher parts, So start with the lowest R14 & Crystal  
+## Step 2  R14 Resistor & Crystal Resonator
+The golden rule of soldering boards is solder from the lower parts to higher parts, so start with the lowest R14 & Crystal  
 Look the PCB markings for the parts location.    
 ![](https://farm8.staticflickr.com/7502/26884549215_da426d4878_z_d.jpg)  
 
-## Step 3 LED & both IC Socket
+## Step 3 LEDs & both IC Sockets
 **Be careful for the LED polarity**, positive lead is marked with the "Plus" sign 
 and the notched side of the IC socket needs to match to the notched mark on PCB.
 ![](https://farm8.staticflickr.com/7395/26884548175_7dc7f79a56_z_d.jpg)
 
-## Step 4 Zener
-Bent the both zener into a 180 degree angle from the marked side.   
+## Step 4 Zener Diodes
+Bent the both zener diodes into 180 degree from the marked side.   
 ![](https://farm8.staticflickr.com/7422/26791034032_aa1ea322ab_m_d.jpg)  
 **Be careful for the polarity **also, face the marked side inside. 
 ![](https://farm8.staticflickr.com/7652/26850546296_7741cb72dd_z_d.jpg)  
 
-## Step 5 Ceramic capacitor
-solder all the Ceramic capacitor.  
+## Step 5 Ceramic Capacitors
+solder all the ceramic capacitors.  
 ![](https://farm8.staticflickr.com/7081/26816993991_170c30590f_z_d.jpg)  
 
-## Step 6 Resistor,Diode and Transistor
+## Step 6 Resistors, Diode and Transistor
 Bent all the other resistor like the picture below then solder.  
 ![](https://farm8.staticflickr.com/7769/26611478550_aa6183b3b1_m_d.jpg)  
-**Be careful for the polarity of diode and transistor**, assamble like the picture below.  
+**Be careful for the polarity of diode and transistor**, assemble it as the picture below.  
 ![](https://farm8.staticflickr.com/7020/26816962661_6b671c5a59_z_d.jpg)  
 
-## Step 7 Veriable Resistor,Caps,Button and USB socket
+## Step 7 Potentiometer, Polarized Capacitor,Button and USB socket
 **Be careful for the polarity of the Capactor**, solder the positive lead to the side marked with "Plus" sign.  
 ![](https://farm8.staticflickr.com/7263/26611473570_5cf6c85564_z_d.jpg)  
 ![](https://farm8.staticflickr.com/7687/26278756614_4abe6f7c08_z_d.jpg)  
 
 ## Step 8 MCU and Speaker
-Assamble Atmega328 to 28 pin socket, make sure the notched-end side is inline with the same notched-end mark on the PCB.
-Also solder the speaker to JP3, note that it doesn't have polarity so solder it in the way you want :D.
+Assamble the Atmega328 MCU to 28 pin socket, make sure the notched-end side is inline with the same notched-end mark on the PCB.
+Also solder your speaker to JP3, note that it doesn't have polarity so solder it in the way you want :D.
 ![](https://farm8.staticflickr.com/7262/26611455670_e7bc85ddb6_z_d.jpg)
 
 <!-- 3D示意圖連結對應 -->

@@ -14,21 +14,21 @@
 |  7.  	| USB Mini-B DIP Connector	|  1 	|               	| ![][CON_USB_MINI_DIP.png] | 
 |  8. 	| Tact Switch	|  1 	|               	| ![][SW_6x6.png]      |  
 |  9.  	| LED	        |  2 	| 1xRed  1xYellow	| ![][LED_3mm.png]     |  
-|  10. 	| 3.3V Zener    	|  2 	|               	| ![][D_DO-35.png]     |  
-|  11. 	| 1N5819 schottky diode 	  |  1 	|               	| ![][D_DO-41.png]     |  
+|  10. 	| 3.3V Zener Diode    	|  2 	|               	| ![][D_DO-35.png]     |  
+|  11. 	| 1N5819 Schottky Diode 	  |  1 	|               	| ![][D_DO-41.png]     |  
 |  12. 	| 2N2222A NPN Transistor    |  1 	|          | ![][TR_TO-92.png]    |  
 |  13. 	| 16MHz Crystal     	      |  1 	|      	| ![][XTAL.png]        |  
 |  14. 	| 100μF 16V Electrolytic Cap|  1 	|     | ![][E_CAP.png]       |  
 |  15. 	| 22pF Ceramic Cap      	  |  2 	| marked 22        	| ![][C_5mm_SMALL.png] |  
 |  16. 	| 0.1uF Ceramic Cap     	  |  3 	| marked 104        	| ![][C_5mm_LARGE.png] |  
-|  17. 	| 10Ω resistor            	|  1 	|         | ![][R_10.png]        |  
-|  18. 	| 10kΩ resistor           	|  1 	|      	| ![][R_10K.png]       |  
-|  19. 	| 1.5kΩ resistor          	|  1 	|        	| ![][R_1.5K.png]      |  
-|  20. 	| 68Ω resistor          	  |  2 	|      	| ![][R_68.png]        |  
-|  21. 	| 220Ω resistor           	|  2 	|       	| ![][R_220.png]       |  
-|  22. 	| 1MΩ resistor            	|  7 	|      	| ![][R_1M.png]        |  
+|  17. 	| 10Ω Resistor            	|  1 	|         | ![][R_10.png]        |  
+|  18. 	| 10kΩ Resistor           	|  1 	|      	| ![][R_10K.png]       |  
+|  19. 	| 1.5kΩ Resistor          	|  1 	|        	| ![][R_1.5K.png]      |  
+|  20. 	| 68Ω Resistor          	  |  2 	|      	| ![][R_68.png]        |  
+|  21. 	| 220Ω Resistor           	|  2 	|       	| ![][R_220.png]       |  
+|  22. 	| 1MΩ Resistor            	|  7 	|      	| ![][R_1M.png]        |  
 |  23. 	| 16Ω 1W Speaker         	  |  1 	| marked 16Ω 1W      	| ![][SPEAKER.png]     |  
-|  24. 	| Variable Resistor         |  1 	|               	| ![][VR_VERT_R09.png] |  
+|  24. 	| Potentiometer        |  1 	|               	| ![][VR_VERT_R09.png] |  
   
 
 ## Step 2  R14 Resistor & Crystal Resonator
@@ -57,8 +57,8 @@ Bent all the other resistor like the picture below then solder.
 **Be careful for the polarity of diode and transistor**, assemble it as the picture below.  
 ![](https://farm8.staticflickr.com/7020/26816962661_6b671c5a59_z_d.jpg)  
 
-## Step 7 Potentiometer, Polarized Capacitor,Button and USB socket
-**Be careful for the polarity of the Capactor**, solder the positive lead to the side marked with "Plus" sign.  
+## Step 7 Potentiometer, Electrolytic Capacitor,Button and USB socket
+**Be careful for the polarity of the capacitor**, solder the positive lead to the side marked with a "Plus" sign.  
 ![](https://farm8.staticflickr.com/7263/26611473570_5cf6c85564_z_d.jpg)  
 ![](https://farm8.staticflickr.com/7687/26278756614_4abe6f7c08_z_d.jpg)  
 

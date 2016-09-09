@@ -16,7 +16,7 @@ USB 直接燒錄，把麻煩的 USB-TTL 拋在腦後吧！
 
 ***
 
-[English]
+[English]  
 This is a little kit made with the core of the Arduino UNO - ATmega328P and the [bootloader]
 (https://github.com/adafruit/Adafruit_ProTrinket_Bootloader) of Adafruit Pro Trinket. It is fully compatible with the newest Arduino IDE. Our goal is to make the world's simplest touch and play audio solution based on Arduino.  
 The board is fully designed with dual in-line package (DIP) components, which makes it easier to solder by beginners.  

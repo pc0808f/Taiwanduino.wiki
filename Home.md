@@ -1,6 +1,6 @@
 ##Welcome to Taiwanduino wiki!
 
-這是一個利用 Arduino UNO 的核心： Atmega328P 搭配 Adafruit trinket pro 的 [bootloader]
+這是一個利用 Arduino UNO 的核心 Atmega328P 搭配 Adafruit trinket pro 的 [bootloader]
 (https://github.com/adafruit/Adafruit_ProTrinket_Bootloader)所製作的發聲小玩具  
 主要的功能是藉由觸控來播放不同的聲音，但同時這也是一片 Arduino IDE 相容版  
 採用全 DIP 元件來設計，讓初學者也能在不需要焊接 SMD 元件的狀況下方便完成  

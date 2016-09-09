@@ -12,10 +12,9 @@ USB 直接燒錄，把麻煩的 USB-TTL 拋在腦後吧！
 如果想要自己丟音效檔案進去，請到[自製音效](https://github.com/will127534/Taiwanduino/wiki/%E8%87%AA%E8%A3%BD%E9%9F%B3%E6%95%88)
 
 想了解全手動的音效轉換轉換流程，請至[The PCM Samples](https://github.com/will127534/Taiwanduino/wiki/The-PCM-Samples)
-
-***
 設計理念與構想細節的可以到[Design](https://github.com/will127534/Taiwanduino/wiki/Design)
 
+***
 
 [English]
 This is a little kit made with the core of the Arduino UNO - ATmega328P and the [bootloader]
@@ -32,5 +31,4 @@ Check out for our audio to array converter at [自製音效](https://github.com/
 
 Converting your audio samples by your own, please click [The PCM Samples](https://github.com/will127534/Taiwanduino/wiki/The-PCM-Samples)
 
-***
-We've wrote our design considerations in [Design](https://github.com/will127534/Taiwanduino/wiki/Design)
+We've wrote our design considerations in [Design](https://github.com/will127534/Taiwanduino/wiki/Design)  

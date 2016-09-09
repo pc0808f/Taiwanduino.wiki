@@ -2,7 +2,7 @@
 
 這是一個利用Arduino UNO的MCU Atmega328P 與 Adafruit trinket pro 的 [bootloader]
 (https://github.com/adafruit/Adafruit_ProTrinket_Bootloader)所製作的發聲小玩具  
-主要的功能是能夠藉由觸控來播放不同的聲音，但同時這也是一片 Arduino IDE 相容版  
+主要的功能是藉由觸控來播放不同的聲音，但同時這也是一片 Arduino IDE 相容版  
 採用全 DIP 元件來設計，讓初學者也能在不需要焊接 SMD 元件的狀況下方便完成  
 
 想開始在我們的台灣PCB上蓋高樓，前往[組裝說明](https://github.com/will127534/Taiwanduino/wiki/%E7%B5%84%E8%A3%9D%E8%AA%AA%E6%98%8E)

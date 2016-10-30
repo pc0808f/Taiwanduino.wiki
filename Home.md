@@ -5,7 +5,7 @@
 採用全 DIP 元件來設計，讓初學者也能在不需要焊接 SMD 元件的狀況下方便完成  
 USB 直接燒錄，把麻煩的 USB-TTL 拋在腦後吧！
 
-想開始在我們的台灣PCB上蓋高樓，前往[組裝說明](https://github.com/will127534/Taiwanduino/wiki/%E7%B5%84%E8%A3%9D%E8%AA%AA%E6%98%8E)
+想開始在我們的台灣PCB上蓋高樓，前往[組裝說明](https://github.com/will127534/Taiwanduino/wiki/Assembly-Guide)
 
 如果你組裝完板子要開始上傳程式，請到 [Blink](https://github.com/will127534/Arduino_Taiwan/wiki/Blink)
 

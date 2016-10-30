@@ -1,6 +1,6 @@
 ##Welcome to Taiwanduino wiki!
 
-這是一個利用 Arduino UNO 的核心 ATmega328P 搭配 Adafruit Pro Trinket 的 [bootloader]
+Taiwanduino 是一個利用 Arduino UNO 的核心 ATmega328P 搭配 Adafruit Pro Trinket 的 [bootloader]
 (https://github.com/adafruit/Adafruit_ProTrinket_Bootloader)所製作的發聲小套件，主要的功能是藉由觸控來播放不同的聲音，同時這也是一片 Arduino IDE 相容版  
 採用全 DIP 元件來設計，讓初學者也能在不需要焊接 SMD 元件的狀況下方便完成  
 USB 直接燒錄，把麻煩的 USB-TTL 拋在腦後吧！
@@ -18,7 +18,7 @@ USB 直接燒錄，把麻煩的 USB-TTL 拋在腦後吧！
 ***
 
 [English]  
-This is a little kit made with the core of the Arduino UNO - ATmega328P and the [bootloader]
+Taiwanduino is a little kit made with the core of the Arduino UNO - ATmega328P and the [bootloader]
 (https://github.com/adafruit/Adafruit_ProTrinket_Bootloader) of Adafruit Pro Trinket. It is fully compatible with the newest Arduino IDE. Our goal is to make the world's simplest touch and play audio solution based on Arduino.  
 The board is fully designed with dual in-line package (DIP) components, which makes it easier to solder by beginners.  
 You can even leave your USB to serial converter at home and upload your sketch directly through USB!

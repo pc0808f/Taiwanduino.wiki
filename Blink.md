@@ -10,6 +10,8 @@
 
 ## Step 2 安裝Arduino Board file
    把/software/Arduino plugin/底下的資料夾複製到Arduino IDE的資料夾底下  
+   OR,用Arduino Borads manager  
+   https://will127534.github.io/Taiwanduino/package_Taiwanduino_index.json
 
 ## Step 3 \上傳/
    打開最經典的範例 Blink 位於檔案>範例>Basic>Blink  
